@@ -1,0 +1,301 @@
+[
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 10000,
+    "category": "freelance",
+    "note": "Website development",
+    "date": {
+      "$date": "2004-11-10T18:30:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 2450,
+    "category": "food",
+    "note": "Grocery shopping",
+    "date": {
+      "$date": "2005-02-03T09:15:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 18500,
+    "category": "salary",
+    "note": "Monthly salary",
+    "date": {
+      "$date": "2006-07-21T05:45:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 3200,
+    "category": "shopping",
+    "note": "New clothes",
+    "date": {
+      "$date": "2007-12-29T16:20:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 7500,
+    "category": "freelance",
+    "note": "Logo design project",
+    "date": {
+      "$date": "2009-03-14T12:10:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 8500,
+    "category": "rent",
+    "note": "Monthly rent",
+    "date": {
+      "$date": "2010-06-01T04:30:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 1200,
+    "category": "transport",
+    "note": "Fuel and metro",
+    "date": {
+      "$date": "2011-09-18T07:25:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 25000,
+    "category": "salary",
+    "note": "Monthly salary",
+    "date": {
+      "$date": "2013-01-31T18:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 4500,
+    "category": "healthcare",
+    "note": "Doctor consultation",
+    "date": {
+      "$date": "2014-05-07T11:40:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 15000,
+    "category": "business",
+    "note": "Client payment",
+    "date": {
+      "$date": "2015-10-23T14:55:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 2100,
+    "category": "entertainment",
+    "note": "Movie and dinner",
+    "date": {
+      "$date": "2017-02-11T19:35:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 32000,
+    "category": "salary",
+    "note": "Monthly salary",
+    "date": {
+      "$date": "2018-08-15T06:05:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 18000,
+    "category": "electronics",
+    "note": "New laptop",
+    "date": {
+      "$date": "2019-11-27T13:45:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 12500,
+    "category": "freelance",
+    "note": "Mobile app project",
+    "date": {
+      "$date": "2020-04-09T10:30:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 2750,
+    "category": "utilities",
+    "note": "Electricity bill",
+    "date": {
+      "$date": "2021-07-03T03:50:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 42000,
+    "category": "salary",
+    "note": "Monthly salary",
+    "date": {
+      "$date": "2022-12-20T17:15:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 6500,
+    "category": "travel",
+    "note": "Weekend trip",
+    "date": {
+      "$date": "2023-03-26T08:40:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 28000,
+    "category": "business",
+    "note": "Project payment",
+    "date": {
+      "$date": "2024-06-12T15:25:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 3900,
+    "category": "food",
+    "note": "Restaurant and groceries",
+    "date": {
+      "$date": "2025-01-05T12:05:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 50000,
+    "category": "salary",
+    "note": "Monthly salary",
+    "date": {
+      "$date": "2025-09-28T06:35:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 7200,
+    "category": "education",
+    "note": "Online course",
+    "date": {
+      "$date": "2026-02-17T09:50:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "income",
+    "amount": 22000,
+    "category": "freelance",
+    "note": "Consulting payment",
+    "date": {
+      "$date": "2026-05-22T16:10:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "user": {
+      "$oid": "6a76b4d2b1545cc004c46e5d"
+    },
+    "type": "expense",
+    "amount": 3100,
+    "category": "shopping",
+    "note": "Household items",
+    "date": {
+      "$date": "2026-08-02T11:55:00.000Z"
+    },
+    "__v": 0
+  }
+]
